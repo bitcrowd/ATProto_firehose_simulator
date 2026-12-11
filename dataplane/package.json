@@ -9,7 +9,7 @@
     "start": "node dataplane.js"
   },
   "dependencies": {
-    "@atproto/bsky": "0.0.250",
+    "@atproto/bsky": "0.5.35",
     "@atproto/identity": "0.4.12"
   }
 }
